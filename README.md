@@ -1,5 +1,9 @@
 # otel-config-go (formerly otel-launcher-go)
 
+[![OSS Lifecycle](https://img.shields.io/osslifecycle/honeycombio/otel-config-go)](https://github.com/honeycombio/home/blob/main/honeycomb-oss-lifecycle-and-practices.md)
+
+**STATUS**: This project is archived and no longer maintained. Use the [OpenTelemetry Go SDK](https://github.com/open-telemetry/opentelemetry-go) directly, with contrib components as needed. The SDK is stable and covers the defaults this library used to set up for you. To send data to Honeycomb, see [Send data with the OpenTelemetry Go SDK](https://docs.honeycomb.io/send-data/go/opentelemetry-sdk/).
+
 This project is a configuration layer that chooses default values for configuration options that many OpenTelemetry users would ultimately configure manually, allowing for minimal code to quickly instrument with OpenTelemetry.
 
 Latest release built with:
